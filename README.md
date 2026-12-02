@@ -32,7 +32,6 @@ browser) and `MOYNOT_dashboard.pdf`.
 - External dataset (optional): NOAA daily summaries for Boston Logan airport (station USW00014739), saved as `boston_weather.csv`
   ([download link](https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00014739&startDate=2015-06-01&endDate=2018-09-30&dataTypes=TMAX,TMIN,PRCP&units=metric&format=csv))
 
-Put the csv files in the same folder as the notebook.
 
 ## Repository content
 | File | Description |
